@@ -394,9 +394,7 @@ The submitted PDF explicitly calls its Real Groq baseline figures illustrative e
 3. Check the exact organization/model quota in Groq Console before sending anything. The public docs are only a reference.
 4. Send at most three baseline calls initially:
 
-```powershell
-python -m experiments.run_real_groq_probe --run --max-requests 3
-```
+
 
 5. Only if quota remains, run a small paper-backed evaluation. The assignment asks for at least 15 authored questions; the bank contains 20. The default run can send up to 15 questions per retrieval configuration (45 model calls), so do not start it without checking remaining quota:
 
